@@ -2,10 +2,14 @@
 
 # dependencies
 /node_modules
+/.npm-cache
 
 # next.js
 /.next/
 /out/
+
+# macOS
+.DS_Store
 
 # production
 /build
