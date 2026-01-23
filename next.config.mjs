@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'export',
-  basePath: '/personalwebsite',
+  // basePath removed for custom domain support
   typescript: {
     ignoreBuildErrors: true,
   },
